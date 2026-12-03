@@ -1,5 +1,8 @@
 # BackgroundLoading
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-BackgroundLoading/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-BackgroundLoading/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-BackgroundLoading/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-BackgroundLoading/releases/latest)
+
 Do you alt-tab while The Long Dark loads, only to come back and find it stopped the moment you looked away? BackgroundLoading is here to help!
 
 BackgroundLoading is a lightweight mod for The Long Dark that keeps the game loading while its window is unfocused. Unity normally pauses a windowed game as soon as it loses focus, so long loads stall until you click back in. BackgroundLoading turns on Unity's "run in background" only while the game is loading, and skips the game's own pause-on-focus-loss during that time. Once the load is done it puts both back, so the game still pauses when unfocused during normal play, just like vanilla.
